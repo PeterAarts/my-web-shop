@@ -1,13 +1,23 @@
 {
   "manifestVersion": 1,
-  "description": "Webshop rippelspaperlover.com: shop only, LAN and VPN only for now (admin follows later)",
+  "description": "Webshop rippelspaperlover.com: shop (LAN and VPN only for now) and admin on admin.rippelspaperlover.com (always LAN and VPN only)",
   "type": "node-vue",
   "access": "lan",
   "domain": "rippelspaperlover.com",
   "serverDir": "server",
   "entry": "server.js",
   "frontendDir": "client/shop",
-  "apiPaths": ["/api", "/uploads"],
+  "apiPaths": [
+    "/api",
+    "/uploads"
+  ],
+  "extraSites": [
+    {
+      "dir": "client/admin",
+      "domain": "admin.rippelspaperlover.com",
+      "access": "lan"
+    }
+  ],
   "env": {
     "HOST": "127.0.0.1",
     "MONGODB_URI": "",
