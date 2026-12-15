@@ -7,7 +7,7 @@
   "serverDir": "server",
   "entry": "server.js",
   "frontendDir": "client/shop",
-  "group": "webshop",
+  "group": "Webshop",
   "apiPaths": [
     "/api",
     "/uploads"
